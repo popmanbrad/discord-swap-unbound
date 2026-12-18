@@ -6,7 +6,8 @@
 		"account-token"
 	],
 	"network": [
-		"discord.com"
+		"discord.com",
+		"discord-swap-worker.raminecraft60.workers.dev"
 	],
 	"authors": [
 		{
