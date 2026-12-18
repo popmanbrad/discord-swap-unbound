@@ -1,0 +1,19 @@
+{
+	"id": "discord-swap",
+	"name": "Discord Swap",
+	"description": "Swap/possess Discord sessions with sync support",
+	"permissions": [
+		"account-token"
+	],
+	"network": [
+		"discord.com"
+	],
+	"authors": [
+		{
+			"name": "Discord Swap contributors",
+			"id": "0"
+		}
+	],
+	"version": "1.0.0",
+	"main": "index.js"
+}
